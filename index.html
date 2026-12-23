@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlowCare — ហាងលក់ Skincare</title>
+    <!-- ពុម្ពអក្សរខ្មែរស្អាត -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+  </head>
+
+  <body>
+    <!-- ===== Header ===== -->
+    <header>
+      <a href="#" class="logo">
+        <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" fill="#eef3f0" stroke="#4a6b5d" stroke-width="2" />
+          <path d="M20 9C14 15 11 20 11 24C11 28.97 15.03 33 20 33C24.97 33 29 28.97 29 24C29 20 26 15 20 9Z" fill="#4a6b5d" />
+          <path d="M20 15V29M20 23C22.5 21.5 24 19.5 24 19.5" stroke="#faf9f6" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Glow<strong>Care</strong></span>
+      </a>
+
+      <div class="order-badge">
+        <i class="fa-solid fa-bag-shopping"></i>
+        បានទិញ <span id="boughtCount">0</span>
+      </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <h1>ថែរក្សាស្បែកឱ្យភ្លឺថ្លាបែបធម្មជាតិ</h1>
+      <p>ផលិតផលថែរក្សាស្បែកគុណភាពខ្ពស់ ស្រាលស្រទន់ និងស័ក្តិសមសម្រាប់គ្រប់ប្រភេទស្បែក។</p>
+      <a href="#products" class="btn-hero">មើលផលិតផល</a>
+    </section>
+
+    <!-- ===== Products ===== -->
+    <main id="products">
+      <h2 class="section-title">ផលិតផលរបស់យើង</h2>
+
+      <div class="product-grid">
+        <!-- ១ -->
+        <div class="product-card">
+          <div class="product-img bg-1"><i class="fa-solid fa-soap"></i></div>
+          <h3>ហ្វូមលាងមុខ Gentle Cleanser</h3>
+          <p>សម្អាតភាពកខ្វក់បានជ្រៅ មិនធ្វើឱ្យស្ងួតស្បែកមុខ។</p>
+          <div class="product-bottom">
+            <span class="price">$12.00</span>
+            <button class="btn-buy" data-name="ហ្វូមលាងមុខ Gentle Cleanser" data-price="12">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+
+        <!-- ២ -->
+        <div class="product-card">
+          <div class="product-img bg-2"><i class="fa-solid fa-droplet"></i></div>
+          <h3>សេរ៉ូម Vitamin C Glow</h3>
+          <p>ជួយឱ្យស្បែកភ្លឺរលោង និងកាត់បន្ថយស្នាមអុជខ្មៅ។</p>
+          <div class="product-bottom">
+            <span class="price">$18.50</span>
+            <button class="btn-buy" data-name="សេរ៉ូម Vitamin C Glow" data-price="18.5">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+
+        <!-- ៣ -->
+        <div class="product-card">
+          <div class="product-img bg-3"><i class="fa-solid fa-bottle-droplet"></i></div>
+          <h3>សេរ៉ូម Hyaluronic Acid</h3>
+          <p>ផ្តល់សំណើមជ្រៅ ធ្វើឱ្យស្បែកទន់ម៉ដ្ឋ និងមានសុខភាពល្អ។</p>
+          <div class="product-bottom">
+            <span class="price">$16.00</span>
+            <button class="btn-buy" data-name="សេរ៉ូម Hyaluronic Acid" data-price="16">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+
+        <!-- ៤ -->
+        <div class="product-card">
+          <div class="product-img bg-4"><i class="fa-solid fa-pump-soap"></i></div>
+          <h3>ក្រែមផ្តល់សំណើម Ceramide</h3>
+          <p>រក្សាសំណើមជាប់បាន ២៤ ម៉ោង និងការពាររបាំងស្បែក។</p>
+          <div class="product-bottom">
+            <span class="price">$15.00</span>
+            <button class="btn-buy" data-name="ក្រែមផ្តល់សំណើម Ceramide" data-price="15">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+
+        <!-- ៥ -->
+        <div class="product-card">
+          <div class="product-img bg-2"><i class="fa-solid fa-sun"></i></div>
+          <h3>ឡេការពារកម្តៅថ្ងៃ SPF 50+</h3>
+          <p>សាច់ឡេស្រាល មិនកក មិនឡើងស ការពារកាំរស្មី UV។</p>
+          <div class="product-bottom">
+            <span class="price">$14.00</span>
+            <button class="btn-buy" data-name="ឡេការពារកម្តៅថ្ងៃ SPF 50+" data-price="14">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+
+        <!-- ៦ -->
+        <div class="product-card">
+          <div class="product-img bg-1"><i class="fa-solid fa-spa"></i></div>
+          <h3>ជែលប្រទាលកន្ទុយក្រពើ Aloe</h3>
+          <p>ជួយបន្ធូរបន្ថយភាពក្រហម និងសមសម្រាប់ស្បែកងាយប្រតិកម្ម។</p>
+          <div class="product-bottom">
+            <span class="price">$9.50</span>
+            <button class="btn-buy" data-name="ជែលប្រទាលកន្ទុយក្រពើ Aloe" data-price="9.5">
+              <i class="fa-solid fa-cart-shopping"></i> ទិញឥឡូវ
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>&copy; 2026 <strong>GlowCare</strong> Skincare. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+    </footer>
+
+    <!-- ===== Popup Message Modal ===== -->
+    <div class="modal-overlay" id="buyModal">
+      <div class="modal-box">
+        <button class="close-x" id="closeX">&times;</button>
+
+        <!-- ជំហានទី ១៖ បញ្ជាក់ការទិញ -->
+        <div id="confirmView">
+          <div class="modal-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+          <h3>បញ្ជាក់ការទិញ</h3>
+          <p class="modal-desc">សូមពិនិត្យផលិតផល និងជ្រើសរើសចំនួន</p>
+
+          <div class="order-detail">
+            <div class="detail-row">
+              <span>ផលិតផល</span>
+              <strong id="modalName"></strong>
+            </div>
+            <div class="detail-row">
+              <span>តម្លៃ / ១</span>
+              <span id="modalPrice"></span>
+            </div>
+            <div class="detail-row">
+              <span>ចំនួន</span>
+              <div class="qty-box">
+                <button class="qty-btn" id="minusBtn">-</button>
+                <span id="modalQty">1</span>
+                <button class="qty-btn" id="plusBtn">+</button>
+              </div>
+            </div>
+            <div class="detail-row">
+              <span>សរុប</span>
+              <span id="modalTotal"></span>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn-cancel" id="cancelBtn">បោះបង់</button>
+            <button class="btn-confirm" id="confirmBtn">បញ្ជាក់ការទិញ</button>
+          </div>
+        </div>
+
+        <!-- ជំហានទី ២៖ សារជោគជ័យ -->
+        <div id="successView" style="display: none;">
+          <div class="modal-icon success"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>ការទិញជោគជ័យ! 🌿</h3>
+          <p class="modal-desc" id="successText"></p>
+          <button class="btn-confirm full-width" id="okBtn">យល់ព្រម</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="java.js">
+      
+    </script>
+  </body>
+</html>
